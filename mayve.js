@@ -1,4 +1,4 @@
-/* MAYVE storefront script (Cafe24 ScriptTags API) — v1 2026-12-08
+/* MAYVE storefront script (Cafe24 ScriptTags API) — v1.1 2026-12-08 (API deploy)
  * 스킨 파일 밖에서 브랜드 표기를 정리하는 스크립트.
  * 법적 상호("주식회사 투데이라잇나우")는 그대로 둔다.
  */
